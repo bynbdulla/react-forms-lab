@@ -57,6 +57,7 @@ input {
   align-items: center;
   justify-content: center;
   padding: 20px;
+  justify-self: center;
 }
 
 .bookCardsDiv {
@@ -66,8 +67,6 @@ input {
   width: 90%;
   margin-top: 20px;
 }
-
-
 
 .bookCard {
   display: flex;
@@ -111,7 +110,13 @@ body {
   min-width: 100vw;
   min-height: 100vh;
 }
-
+button{
+  background-color: rgb(71, 6, 71);
+  border: none;
+  height: 30px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+}
 #root {
   width: 1126px;
   max-width: 100%;
@@ -138,6 +143,7 @@ h1 {
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
+    justify-self: center;
   }
 }
 h2 {
@@ -161,6 +167,9 @@ code,
   color: var(--text-h);
 }
 
+label{
+  text-align: left;
+}
 code {
   font-size: 15px;
   line-height: 135%;
